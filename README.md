@@ -76,32 +76,16 @@ If you like what I do, maybe consider buying me a **coffee/tea** 🥺👉👈
 
 
 <p align="center" width="100%">
-<a title="Oracle Java Foundations" href="https://x.com/MadhushaPrasad/status/1889826614533562474">
-  <img width="120px" height="130px" src="https://github.com/user-attachments/assets/3e8ea33a-0cc2-4ecd-b14b-328110534483">
+<a title="GitKraken Ambassador" href="https://github.com/user-attachments/assets/b45339d3-445d-4246-8740-f76bdb4d2bf2">
+  <img width="120px" height="120px" alt="GitKraken Ambassador Gradient Badge" src="https://github.com/user-attachments/assets/b45339d3-445d-4246-8740-f76bdb4d2bf2" />
 </a>
-  
+
 <a title="GitHub Foundations" href="https://www.credly.com/badges/ba618d67-a915-4ea2-968e-1f2b039e05dd/public_url">
   <img  width="120px" height="120px" src="https://images.credly.com/images/024d0122-724d-4c5a-bd83-cfe3c4b7a073/image.png">
 </a>
 
-<a title="Introduction to Kubernetes" href="https://www.credly.com/badges/b6dc240c-eadc-45c8-885a-0512f5ffda5e/public_url">
-  <img  width="120px" height="120px" src="https://images.credly.com/images/4b5a8636-c554-482d-bbdc-7925fb3624c3/blob">
-</a>
-
-<a title="Introduction to GitOps" href="https://www.credly.com/badges/a0ec29bc-e16f-4637-ab0b-a7e0e1f16f00/public_url">
-  <img  width="120px" height="120px" src="https://images.credly.com/size/340x340/images/032a65da-a036-4d05-ad80-8fc1274363ab/blob">
-</a>
- 
-<a title="AWS Educate Introduction to Cloud 101" href="https://www.credly.com/badges/6c81503a-2a79-41aa-ab67-6bbda8a8611b">
-  <img  width="120px" height="120px" src="https://github.com/user-attachments/assets/f59a2132-a218-410e-9c74-1b471782fd6b">
-</a>
- 
 <a title="Microsoft Student Ambassadors" href="https://mvp.microsoft.com/en-US/studentambassadors/profile/51a80262-30dd-44a1-9fa8-9d76fe13652b">
   <img width="120px" height="120px" src="https://mvp.microsoft.com/Assets/UserProfile/MSA/Badge/LevelAssociate.png">
-</a>
-
-<a title="vue.js forge certificate of participation" href="https://conference.vueschool.io/attendees/4N6fauAhHK/certificate/download?signature=5d0dc75b79981ad4756d459cb56585a794eecec7bf72b0aeb336e8453f8d0e02">
-  <img width="120px" height="120px" src="https://vuejsforge.com/.netlify/images?url=%2Fimages%2Flogo-vuejs-forge.svg">
 </a>
 
 <a title="MongoDB for SQL Experts" href="https://learn.mongodb.com/c/j7AaJ_4eSdOmVbTD-xq8hA">
@@ -119,8 +103,27 @@ If you like what I do, maybe consider buying me a **coffee/tea** 🥺👉👈
 <a title="API Test Automation" href="https://api.badgr.io/public/assertions/P-NFKkEwTeWdeRVkxOQRgA?identity__email=madushaprasad21%40gmail.com">
   <img width="120px" height="120px" src="https://media.badgr.com/uploads/badges/assertion-P-NFKkEwTeWdeRVkxOQRgA.png?versionId=i1HSMWd31exH0OATjBOvTAbDk7WiR9Jj">
 </a>
-</p>
 
+<a title="vue.js forge certificate of participation" href="https://conference.vueschool.io/attendees/4N6fauAhHK/certificate/download?signature=5d0dc75b79981ad4756d459cb56585a794eecec7bf72b0aeb336e8453f8d0e02">
+  <img width="120px" height="120px" src="https://vuejsforge.com/.netlify/images?url=%2Fimages%2Flogo-vuejs-forge.svg">
+</a>
+
+<a title="AWS Educate Introduction to Cloud 101" href="https://www.credly.com/badges/6c81503a-2a79-41aa-ab67-6bbda8a8611b">
+  <img  width="120px" height="120px" src="https://github.com/user-attachments/assets/f59a2132-a218-410e-9c74-1b471782fd6b">
+</a>
+  
+<a title="Oracle Java Foundations" href="https://x.com/MadhushaPrasad/status/1889826614533562474">
+  <img width="120px" height="130px" src="https://github.com/user-attachments/assets/3e8ea33a-0cc2-4ecd-b14b-328110534483">
+</a>
+
+<a title="Introduction to Kubernetes" href="https://www.credly.com/badges/b6dc240c-eadc-45c8-885a-0512f5ffda5e/public_url">
+  <img  width="120px" height="120px" src="https://images.credly.com/images/4b5a8636-c554-482d-bbdc-7925fb3624c3/blob">
+</a>
+
+<a title="Introduction to GitOps" href="https://www.credly.com/badges/a0ec29bc-e16f-4637-ab0b-a7e0e1f16f00/public_url">
+  <img  width="120px" height="120px" src="https://images.credly.com/size/340x340/images/032a65da-a036-4d05-ad80-8fc1274363ab/blob">
+</a>
+</p>
 
 <!--END_SECTION:badges-->
 
